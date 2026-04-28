@@ -1,0 +1,7 @@
+services:
+  commerce_order_logger.order_subscriber:
+    class: Drupal\commerce_order_logger\EventSubscriber\OrderSubscriber
+    arguments:
+      - '@logger.channel.commerce_order_logger'
+    tags:
+      - { name: event_subscriber }

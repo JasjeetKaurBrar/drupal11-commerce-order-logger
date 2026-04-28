@@ -1,0 +1,8 @@
+name: Commerce Order Logger
+type: module
+description: Logs key Drupal Commerce order details when an order is placed.
+package: Commerce
+core_version_requirement: ^11
+dependencies:
+  - commerce:commerce_order
+  - state_machine:state_machine
